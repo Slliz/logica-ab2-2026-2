@@ -19,7 +19,7 @@
 ## Interação 3 — Núcleo (`parser.py`)
 - **Pedido do aluno:** Seguir com a implementação.
 - **Contribuição da LLM:** Escreveu tokenizer, parser (descida recursiva), AST, impressão, avaliador e tabela-verdade; testou com round-trip e casos de erro.
-- **Contribuição do aluno:**revisou e testou.
+- **Contribuição do aluno:** Revisou e testou.
 
 ## Interação 4 — Instalação e primeiro teste
 - **Pedido do aluno:** Como testar? Python não foi encontrado.
