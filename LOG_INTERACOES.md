@@ -19,7 +19,7 @@
 ## Interação 3 — Núcleo (`parser.py`)
 - **Pedido do aluno:** Seguir com a implementação.
 - **Contribuição da LLM:** Escreveu tokenizer, parser (descida recursiva), AST, impressão, avaliador e tabela-verdade; testou com round-trip e casos de erro.
-- **Contribuição do aluno:** Revisou e testou.
+- **Contribuição do aluno:** _(preencher: o que você revisou, testou, alterou)_
 
 ## Interação 4 — Instalação e primeiro teste
 - **Pedido do aluno:** Como testar? Python não foi encontrado.
@@ -34,4 +34,6 @@
   - Implementou o DPLL (propagação unitária, literal puro, decisão com retrocesso) e o menu.
   - Escreveu `testes.py`, que compara tudo com força bruta em 400 fórmulas aleatórias.
   - Corrigiu a impressão (mais parênteses) e uma mensagem de erro do parser após revisar a saída.
-- **Contribuição do aluno:** Rodou o menu, testou suas próprias fórmulas, comparou as leis com a tabela.
+- **Contribuição do aluno:** _(preencher: rodou o menu, testou suas próprias fórmulas, comparou as leis com a tabela da sala, ajustes feitos...)_
+
+<!-- Copie o bloco acima para cada nova interação. Seja específico sobre quem fez o quê. -->
