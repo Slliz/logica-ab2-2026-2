@@ -1,8 +1,7 @@
 # Lógica Proposicional — Lista AB2 (2026.2)
 
 **Disciplina:** Lógica · **Professor:** Evandro Costa
-**Aluno(a):** _SEU NOME_ · **Matrícula:** _SUA MATRÍCULA_
-
+**Aluno(a):**Ethan Victor Bezerra de Melo · **Matrícula:**2026022893
 Sistemas desenvolvidos em **Python 3.10+** em estilo *pair programming* com uma LLM (Claude, da Anthropic).
 Todas as interações com a LLM e a contribuição de cada parte estão documentadas em [`LOG_INTERACOES.md`](LOG_INTERACOES.md).
 
