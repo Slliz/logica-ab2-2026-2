@@ -9,8 +9,9 @@ Todas as interações com a LLM e a contribuição de cada parte estão document
 ## Como executar
 
 ```bash
-python main.py      # menu interativo (Questão 1)
-python testes.py    # testes automáticos (comparam tudo com a tabela-verdade)
+python main.py      # menu interativo (Questões 1 e 2)
+python testes.py    # testes automáticos da Questão 1
+python testes_q2.py # testes automáticos da Questão 2
 ```
 
 Não há dependências externas, só o Python 3.10 ou mais novo.
@@ -38,6 +39,18 @@ Não há dependências externas, só o Python 3.10 ou mais novo.
 
 Leis usadas: Bicondicional, Condicional, Dupla negação, De Morgan, Distributividade, Idempotência, Complemento, Identidade, Absorção, Comutatividade e Associatividade.
 
+## Questão 2 — Argumentos
+
+| Item | O que faz | Onde está |
+|---|---|---|
+| (i) | **Tradução** de português para lógica proposicional, por regras (se...então, somente se, a menos que, nem...nem, ou, e, não...). Mostra o dicionário de átomos e permite corrigir com `unir X Y` e `neg X Y` | `traducao.py` |
+| (ii) | **Dedução natural** com MP, MT, SH, SD, I& e E&: saturação + prova mínima numerada com justificativas. Se não prova, diz se o argumento é inválido ou válido-mas-não-provável com essas 6 regras | `deducao.py` |
+| (iii) | **Consequência lógica** pelos dois teoremas: (1) (P1&...&Pn) -> Q é tautologia; (2) P1&...&Pn&~Q é contradição (conferido também com o DPLL) | `consequencia.py` |
+
+No menu: opções 6 a 9. O argumento pode ser digitado em português ou já em lógica (`P -> Q ; P |- Q`).
+
+Limitações da tradução: não trata quantificadores (todo/algum/nenhum), sujeito composto ("João e Maria vão") nem "ou...ou" exclusivo; formas verbais diferentes ("chove"/"chova") viram átomos distintos e devem ser unidas com `unir`.
+
 ## Estrutura
 
 ```
@@ -47,11 +60,11 @@ Leis usadas: Bicondicional, Condicional, Dupla negação, De Morgan, Distributiv
 ├── normal_forms.py     # reescrita algébrica: FNC e FND
 ├── equivalencias.py    # Q1(i)
 ├── sat.py              # Q1(iv) - DPLL
-├── testes.py           # testes automáticos
+├── traducao.py         # Q2(i)
+├── deducao.py          # Q2(ii)
+├── consequencia.py     # Q2(iii)
+├── testes.py           # testes automáticos (Q1)
+├── testes_q2.py        # testes automáticos (Q2)
 ├── LOG_INTERACOES.md   # documentação das interações com a LLM (Obs1)
 └── README.md
 ```
-
-## Questão 2
-
-_Em desenvolvimento._
